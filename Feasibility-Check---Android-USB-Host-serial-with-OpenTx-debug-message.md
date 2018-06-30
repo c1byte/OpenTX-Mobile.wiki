@@ -25,3 +25,9 @@ OpenTx device could detected as 3 different USB devices
 `#define USBD_CDC_PRODUCT_FS_STRING          USB_NAME " Serial Port"`
 `#define USBD_CDC_CONFIGURATION_FS_STRING    "VSP Config"`
 `#define USBD_CDC_INTERFACE_FS_STRING        "VSP Interface"`
+
+## Additional information link
+USB Host
+http://eminentstar.tistory.com/29
+
+
