@@ -29,6 +29,7 @@ OpenTx device could detected as 3 different USB devices
 ## Additional information link
 USB Host
 http://eminentstar.tistory.com/29
+
 Android UI
 https://github.com/wasabeef/awesome-android-ui
 
