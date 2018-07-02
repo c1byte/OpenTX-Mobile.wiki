@@ -8,3 +8,4 @@
 
 ## Useful link
 * Android Studio GitHub 연동법 http://itpangpang.xyz/164
+* Android Studio Resource build Automation http://faith-developer.tistory.com/9
