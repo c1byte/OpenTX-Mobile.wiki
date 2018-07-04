@@ -13,11 +13,12 @@ Opentx sent Channel state to openTx-mobile
 
 
 ## ID table
-# OpentTx to OpenTx-mobile
+### OpentTx to OpenTx-mobile
 00 : Not Used
 01 : Channel state
+11 : R
 
-# OpenTx-mobile to OpenTx
+### OpenTx-mobile to OpenTx
 A0 : Not Used
 A1 : 
 
